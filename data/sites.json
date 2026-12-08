@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "updated": "2026-12-08",
+  "sites": [
+    {
+      "name": "GitHub",
+      "category": "developer",
+      "url": "https://github.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "GitHub Gist",
+      "category": "developer",
+      "url": "https://gist.github.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "GitLab",
+      "category": "developer",
+      "url": "https://gitlab.com/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "SourceHut",
+      "category": "developer",
+      "url": "https://sr.ht/~{username}/",
+      "check": "status"
+    },
+    {
+      "name": "Codeberg",
+      "category": "developer",
+      "url": "https://codeberg.org/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Gitea",
+      "category": "developer",
+      "url": "https://gitea.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Docker Hub",
+      "category": "developer",
+      "url": "https://hub.docker.com/u/{username}",
+      "check": "status"
+    },
+    {
+      "name": "npm",
+      "category": "developer",
+      "url": "https://www.npmjs.com/~{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "RubyGems",
+      "category": "developer",
+      "url": "https://rubygems.org/profiles/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Packagist",
+      "category": "developer",
+      "url": "https://packagist.org/users/{username}/",
+      "check": "status"
+    },
+    {
+      "name": "Hugging Face",
+      "category": "developer",
+      "url": "https://huggingface.co/{username}",
+      "check": "status"
+    },
+    {
+      "name": "HackerOne",
+      "category": "developer",
+      "url": "https://hackerone.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Replit",
+      "category": "developer",
+      "url": "https://replit.com/@{username}",
+      "check": "status"
+    },
+    {
+      "name": "Dev Community",
+      "category": "developer",
+      "url": "https://dev.to/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Keybase",
+      "category": "developer",
+      "url": "https://keybase.io/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Lobsters",
+      "category": "developer",
+      "url": "https://lobste.rs/~{username}",
+      "check": "status"
+    },
+    {
+      "name": "Hacker News",
+      "category": "developer",
+      "url": "https://news.ycombinator.com/user?id={username}",
+      "check": "text",
+      "not_found_body": "No such user"
+    },
+    {
+      "name": "LeetCode",
+      "category": "developer",
+      "url": "https://leetcode.com/{username}/",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "CodePen",
+      "category": "developer",
+      "url": "https://codepen.io/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Codeforces",
+      "category": "developer",
+      "url": "https://codeforces.com/profile/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "TryHackMe",
+      "category": "developer",
+      "url": "https://tryhackme.com/p/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Medium",
+      "category": "developer",
+      "url": "https://medium.com/@{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Product Hunt",
+      "category": "developer",
+      "url": "https://www.producthunt.com/@{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "itch.io",
+      "category": "developer",
+      "url": "https://{username}.itch.io",
+      "check": "status"
+    },
+    {
+      "name": "X",
+      "category": "social",
+      "url": "https://x.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Reddit",
+      "category": "social",
+      "url": "https://www.reddit.com/user/{username}/",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Mastodon",
+      "category": "social",
+      "url": "https://mastodon.social/@{username}",
+      "check": "status"
+    },
+    {
+      "name": "Telegram",
+      "category": "social",
+      "url": "https://t.me/{username}",
+      "check": "text",
+      "expect_body": "tgme_page_title"
+    },
+    {
+      "name": "VK",
+      "category": "social",
+      "url": "https://vk.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "OK.ru",
+      "category": "social",
+      "url": "https://ok.ru/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Tumblr",
+      "category": "social",
+      "url": "https://{username}.tumblr.com",
+      "check": "status"
+    },
+    {
+      "name": "Flickr",
+      "category": "social",
+      "url": "https://www.flickr.com/people/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Vero",
+      "category": "social",
+      "url": "https://vero.co/{username}",
+      "check": "status"
+    },
+    {
+      "name": "About.me",
+      "category": "social",
+      "url": "https://about.me/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Disqus",
+      "category": "social",
+      "url": "https://disqus.com/by/{username}/",
+      "check": "status"
+    },
+    {
+      "name": "Gravatar",
+      "category": "social",
+      "url": "https://gravatar.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Linktree",
+      "category": "social",
+      "url": "https://linktr.ee/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Patreon",
+      "category": "social",
+      "url": "https://www.patreon.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Ko-fi",
+      "category": "social",
+      "url": "https://ko-fi.com/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Buy Me a Coffee",
+      "category": "social",
+      "url": "https://buymeacoffee.com/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Dribbble",
+      "category": "creative",
+      "url": "https://dribbble.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Behance",
+      "category": "creative",
+      "url": "https://www.behance.net/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "DeviantArt",
+      "category": "creative",
+      "url": "https://www.deviantart.com/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "ArtStation",
+      "category": "creative",
+      "url": "https://www.artstation.com/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Substack",
+      "category": "writing",
+      "url": "https://{username}.substack.com",
+      "check": "status"
+    },
+    {
+      "name": "Blogspot",
+      "category": "writing",
+      "url": "https://{username}.blogspot.com",
+      "check": "status"
+    },
+    {
+      "name": "Teletype",
+      "category": "writing",
+      "url": "https://teletype.in/@{username}",
+      "check": "status"
+    },
+    {
+      "name": "Habr",
+      "category": "writing",
+      "url": "https://habr.com/ru/users/{username}/",
+      "check": "status"
+    },
+    {
+      "name": "GitBook",
+      "category": "writing",
+      "url": "https://{username}.gitbook.io",
+      "check": "status"
+    },
+    {
+      "name": "Notion",
+      "category": "writing",
+      "url": "https://www.notion.so/@{username}",
+      "check": "status"
+    },
+    {
+      "name": "Wattpad",
+      "category": "writing",
+      "url": "https://www.wattpad.com/user/{username}",
+      "check": "status"
+    },
+    {
+      "name": "SoundCloud",
+      "category": "music",
+      "url": "https://soundcloud.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Mixcloud",
+      "category": "music",
+      "url": "https://www.mixcloud.com/{username}/",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "YouTube",
+      "category": "video",
+      "url": "https://www.youtube.com/@{username}",
+      "check": "status"
+    },
+    {
+      "name": "Kick",
+      "category": "video",
+      "url": "https://kick.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Rumble",
+      "category": "video",
+      "url": "https://rumble.com/user/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Steam",
+      "category": "gaming",
+      "url": "https://steamcommunity.com/id/{username}",
+      "check": "text",
+      "not_found_body": "Steam Community :: Error"
+    },
+    {
+      "name": "Roblox",
+      "category": "gaming",
+      "url": "https://www.roblox.com/user.aspx?username={username}",
+      "check": "text",
+      "not_found_body": "\"isValid\":false"
+    },
+    {
+      "name": "Chess.com",
+      "category": "gaming",
+      "url": "https://www.chess.com/member/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Lichess",
+      "category": "gaming",
+      "url": "https://lichess.org/@/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "MyAnimeList",
+      "category": "gaming",
+      "url": "https://myanimelist.net/profile/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Codecademy",
+      "category": "education",
+      "url": "https://www.codecademy.com/profiles/{username}",
+      "check": "text",
+      "not_found_body": "Profile Not Found"
+    },
+    {
+      "name": "Wikipedia",
+      "category": "education",
+      "url": "https://en.wikipedia.org/wiki/User:{username}",
+      "check": "status"
+    },
+    {
+      "name": "OpenStreetMap",
+      "category": "education",
+      "url": "https://www.openstreetmap.org/user/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Calendly",
+      "category": "business",
+      "url": "https://calendly.com/{username}",
+      "check": "status"
+    },
+    {
+      "name": "Gumroad",
+      "category": "business",
+      "url": "https://{username}.gumroad.com",
+      "check": "status"
+    },
+    {
+      "name": "Fiverr",
+      "category": "business",
+      "url": "https://www.fiverr.com/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Crunchbase",
+      "category": "business",
+      "url": "https://www.crunchbase.com/person/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    },
+    {
+      "name": "Poshmark",
+      "category": "shopping",
+      "url": "https://poshmark.com/closet/{username}",
+      "check": "status"
+    },
+    {
+      "name": "eBay",
+      "category": "shopping",
+      "url": "https://www.ebay.com/usr/{username}",
+      "check": "status",
+      "waf": true,
+      "note": "may refuse datacenter or automated connections"
+    }
+  ]
+}

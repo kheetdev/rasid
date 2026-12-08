@@ -1,0 +1,56 @@
+[build-system]
+requires = [ "poetry-core>=1.2.0" ]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry-version-plugin]
+source = "init"
+
+[tool.poetry]
+name = "rasid"
+version = "1.0.0"
+description = "Rasid: find usernames across social networks and read what a photo says about itself"
+license = "MIT"
+authors = [
+    "Noor Wahba"
+]
+readme = "README.md"
+packages = [ { include = "sherlock_project"} ]
+keywords = [ "osint", "reconnaissance", "information gathering", "arabic", "exif" ]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Natural Language :: English",
+    "Natural Language :: Arabic",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security"
+]
+homepage = "https://github.com/kheetdev/rasid"
+repository = "https://github.com/kheetdev/rasid"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+certifi = ">=2019.6.16"
+colorama = "^0.4.1"
+PySocks = "^1.7.0"
+requests = "^2.22.0"
+requests-futures = "^1.0.0"
+stem = "^1.8.0"
+Pillow = { version = ">=10.0.0", optional = true }
+
+[tool.poetry.extras]
+image = [ "Pillow" ]
+
+[tool.poetry.group.dev.dependencies]
+jsonschema = "^4.0.0"
+rstr = "^3.2.2"
+pytest = "^8.4.2"
+pytest-xdist = "^3.8.0"
+
+[tool.poetry.scripts]
+rasid = 'sherlock_project.sherlock:main'

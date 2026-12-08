@@ -1,0 +1,39 @@
+Rasid
+=====
+
+Rasid is a modified version of Sherlock, the username search tool at
+https://github.com/sherlock-project/sherlock.
+
+Sherlock is released under the MIT licence, Copyright (c) 2019 Sherlock Project.
+The licence text is in LICENSE and has not been changed.
+
+Base commit
+-----------
+
+This version started from Sherlock commit 8d04b636979db6f0895c16e2526e7e21f0184526
+(2026-12-02), which is upstream version 0.16.2.
+
+What changed
+------------
+
+- The promotional lines that upstream prints at the end of every run are gone.
+- The version check against the GitHub API is gone, so a run does not contact
+  GitHub.
+- The site list and the false positive exclusion list are bundled inside the
+  package. Local data is the default and no site list is downloaded at runtime.
+- The Excel export is gone, along with the pandas and openpyxl dependencies.
+- Arabic output was added, switched on with --ar. English remains the default
+  and its output is unchanged.
+- An image metadata module was added, switched on with --image. It reads EXIF,
+  GPS, a map link and a place name, and prints reverse image search links. It
+  needs Pillow, which is the only optional dependency.
+- Several usernames in one command now write one file each, and the run ends
+  with a combined report.
+- The name shown to the user is Rasid. The Python package keeps upstream's
+  package name (sherlock_project) so that the two trees stay easy to compare.
+
+What did not change
+-------------------
+
+The site list, the detection methods, the colours and the shape of the terminal
+output are upstream's work.
